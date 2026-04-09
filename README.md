@@ -14,31 +14,35 @@ You control a block that climbs upward by jumping across platforms.
 - Longer hold = higher jump  
 - Holding too long can **break the platform**
 
-The goal is simple:
-> **Climb as high as possible without falling**
+> 🎯 Goal: Climb as high as possible without falling.
 
 ---
 
 ## ⚡ Features
 
 ### 🎯 Charge-Based Jump System
-- Skill-based jump mechanic
-- Variable jump height depending on hold time
+- Variable jump height based on hold duration
+- Rewards precision and timing
 
 ### 🧱 Platform Types
 - **Normal Platform** → Safe landing  
 - **Weak Platform** → Breaks if overcharged  
 - **Countdown Platform** → Disappears after a few seconds  
-- **Booster Platform** → Launches player high instantly  
+- **Booster Platform** → Launches player upward instantly  
 
-### ⬆️ Infinite Scrolling World
-- Camera follows the player upward
-- Platforms generate dynamically
+### ⬆️ Infinite World
+- Smooth vertical camera movement  
+- Dynamic platform generation  
 
-### 🎮 Controls
-- **SPACE** → Charge & Jump  
-- **LEFT ARROW** → Move left  
-- **RIGHT ARROW** → Move right  
+---
+
+## 🎮 Controls
+
+| Key           | Action              |
+|--------------|--------------------|
+| SPACE        | Charge & Jump      |
+| LEFT ARROW   | Move Left          |
+| RIGHT ARROW  | Move Right         |
 
 ---
 
@@ -51,6 +55,9 @@ The goal is simple:
 
 ## 🚀 Installation & Setup
 
-1. Clone the repository:
+### 1. Clone the repository
 ```bash
 git clone https://github.com/your-username/block-hopper.git
+cd block-hopper
+pip install pygame
+python game.py
